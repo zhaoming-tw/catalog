@@ -38,6 +38,14 @@ header{display:flex;justify-content:space-between;align-items:center;gap:8px;pad
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;margin-top:10px;border:2px solid transparent}
 .line{background:#06C755;color:#fff}.share{background:#fff;border-color:var(--orange);color:var(--ink)}
 #said{font-size:14px;color:var(--mute);min-height:1.6em;margin-top:6px;word-break:break-all}
+.guide{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 12px;margin-top:16px;padding:14px 16px;background:#fff;border:2px solid var(--orange);border-radius:14px}
+.guide b{font-size:17px}.guide span{font-size:14px;color:var(--mute)}
+.guidepage{max-width:720px}.guidepage h1{margin-bottom:16px}.guidepage h2{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;background:#fff;table-layout:fixed;text-align:center;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 4px;vertical-align:middle;line-height:1.45}
+tr:first-child th{background:var(--ink);color:#fff;font-size:17px}tr th:first-child{width:21%;font-size:14px}
+td em{font-style:normal;font-weight:700;color:#c0392b}
+.guidepage ol,.guidepage ul{padding-left:1.3em}.guidepage li{margin-bottom:8px}
 footer{background:var(--ink);color:#fff;margin-top:32px;padding:28px 0 40px}
 footer .lead{margin-bottom:6px}footer .btn{max-width:360px;margin-bottom:18px}
 footer dt{font-size:13px;color:#b9b3ae;margin-top:10px}footer dd a{text-decoration:underline;text-underline-offset:3px}

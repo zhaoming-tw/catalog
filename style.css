@@ -60,3 +60,48 @@ td em{font-style:normal;font-weight:700;color:#c0392b}
 footer{background:var(--ink);color:#fff;margin-top:32px;padding:28px 0 40px}
 footer .lead{margin-bottom:6px}footer .btn{max-width:360px;margin-bottom:18px}
 footer dt{font-size:13px;color:#b9b3ae;margin-top:10px}footer dd a{text-decoration:underline;text-underline-offset:3px}
+/* === Replit 風格（12-15 詮哥選定）：奶油色底、8px 圓角、細線框不放陰影、暖色淡底卡片（照 Replit DESIGN.md）=== */
+:root{--bg:#faf6f1;--line:#e0ded9;--ink:#18191b;--mute:#6f6c6a;--peach:#f9f1ee;--sand:#f3f2ee}
+body{background:var(--bg);letter-spacing:-.01em}
+header{background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{font-size:21px;letter-spacing:0}
+.hero{background:var(--bg);color:var(--ink);padding:14px 0 6px}
+.banner{height:clamp(170px,38vw,340px);margin:0 max(16px,calc((100% - 1008px)/2)) 14px;border-radius:12px}
+.cap{padding-top:50px;padding-bottom:14px}.cap .wrap{padding:0 16px}
+.hero h1{font-size:clamp(22px,5.8vw,34px);font-weight:700;letter-spacing:-.03em}
+.entry{gap:8px}
+.entry a{background:var(--peach);border:1px solid #f0dcd3;border-radius:12px;padding:10px 10px}
+.entry img{mix-blend-mode:multiply}
+.feature{margin-top:8px;padding:10px 12px;border:1px solid var(--orange);border-radius:12px;background:#fff}
+.feature img{border-radius:8px}
+.feature em{background:var(--peach);color:#b4560f}
+.filter{background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0 8px}
+.search{border-radius:10px;border:1px solid #d8d5cf;background:#fff}
+.chips button{background:var(--sand);border:1px solid #dbdad3;border-radius:999px;padding:4px 14px;font-size:15px;color:#212225}
+.chips button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#18191b}
+.grid{gap:12px;padding:16px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 8px 14px;gap:2px}
+.ph{border:0;border-radius:8px;background:var(--sand);margin-bottom:8px}
+.ph img{padding:5%;mix-blend-mode:multiply}
+.card b,.card small{padding:0 4px}
+.card b{font-size:18px;font-weight:700;letter-spacing:-.02em;color:#312e2e}
+.card small{font-size:15px}
+.guideph{background:var(--peach)}
+.big{border-radius:12px}
+.btn{border-radius:8px}
+footer{background:#faf5f0;color:var(--ink);border-top:1px solid var(--line)}
+footer dt{color:var(--mute)}footer .lead{color:var(--ink)}
+/* === 浮動選單（12-15 詮哥選定，學 js-webbing）：白色圓角選單浮在橫幅圖上 === */
+header{position:relative;z-index:5;margin:12px 12px 0;padding:10px 16px;border:0;border-radius:16px;background:#fff;box-shadow:0 6px 24px rgba(40,25,10,.14)}
+@media(min-width:1040px){header{margin:14px auto 0;max-width:1008px;width:calc(100% - 32px);padding:10px 22px}}
+.brand img{width:44px;height:44px}.brand{font-size:20px}
+.hero{margin-top:-82px;padding-top:0}
+.banner{margin:0 0 14px;border-radius:0;height:clamp(250px,52vw,440px)}
+.banner>img{object-position:50% 55%}
+.banner::before{content:"";position:absolute;inset:0 0 auto 0;height:110px;background:linear-gradient(to bottom,rgba(20,14,8,.35),rgba(20,14,8,0));z-index:1}
+.cap{z-index:2}
+.entry{padding-top:0}
+.entry a{box-shadow:0 2px 10px rgba(40,25,10,.06)}
+.chips button{padding:6px 16px}
+.hero h1{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.entry img,.feature img{mix-blend-mode:multiply}
